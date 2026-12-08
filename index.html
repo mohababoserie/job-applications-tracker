@@ -21,7 +21,8 @@
   --ease:cubic-bezier(.165,.84,.44,1);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
+main,.closing{overflow-x:clip}
 body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font);font-weight:400;font-size:15.2px;line-height:1.4;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .up{text-transform:uppercase}
@@ -34,6 +35,8 @@ a{color:inherit}
 /* ---------- fixed navigation ---------- */
 .nav{position:fixed;inset:0 0 auto 0;z-index:1000;padding:var(--g);display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
 .nav > *{pointer-events:auto}
+.nav::before{content:"";position:absolute;inset:0 0 -36px 0;z-index:-1;background:linear-gradient(var(--canvas) 55%,rgba(229,228,224,0));pointer-events:none;opacity:0;transition:opacity .6s ease}
+.nav.scrolled::before{opacity:1}
 .identity{font-size:30.5px;line-height:1.4;text-decoration:none}
 .identity sup{font-size:.55em}
 .nav-right{display:flex;align-items:center;gap:24px}
@@ -185,6 +188,7 @@ a{color:inherit}
 }
 @media (max-width:767px){
   .nav-right .tlink{display:none}
+  .dot{display:none}
   .identity{font-size:22px}
   .hero{height:max(680px,100svh)}
   .hero .orb{width:300px;height:300px}
@@ -312,9 +316,9 @@ a{color:inherit}
   <span class="orbit b" aria-hidden="true"></span>
   <div class="grid">
     <h2 class="invite">
-      <span class="line">Seen a role</span>
-      <span class="line">that fits? <a class="capsule cta" href="https://github.com/mohababoserie/job-applications-tracker/issues/new" target="_blank" rel="noopener">Suggest it <span class="arr ne">↗</span></a></span>
-      <span class="line">Let’s find it</span>
+      <span class="line">Spotted</span>
+      <span class="line">a fit? <a class="capsule cta" href="https://github.com/mohababoserie/job-applications-tracker/issues/new" target="_blank" rel="noopener">Suggest it <span class="arr ne">↗</span></a></span>
+      <span class="line">Let’s land it</span>
       <span class="line">To+gether</span>
     </h2>
     <nav class="footnav" aria-label="Footer">
@@ -346,6 +350,11 @@ a{color:inherit}
   const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : null;
   const fmtDate = (s) => { if (!s || !/^\d{4}-\d{2}-\d{2}/.test(s)) return s || '—'; const d = new Date(s.slice(0, 10) + 'T00:00:00Z'); return d.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'}); };
   const supEl = (text, n) => { const s = el('span', null, text); const sup = el('sup', null, String(n)); s.append(sup); return s; };
+
+  // nav fade once the page moves past the opening
+  const nav = $('.nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > window.innerHeight * 0.8);
+  window.addEventListener('scroll', onScroll, {passive: true}); onScroll();
 
   // menu
   const btn = $('.menu-btn'), menu = $('#menu');
