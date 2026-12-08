@@ -3,7 +3,9 @@
 B2B / project **Sales Manager** roles in **building materials**: Egypt first, then Gulf and other jobs open to Egyptian candidates.
 New matches are added every day by a job-search agent; statuses are updated as applications move on.
 
-_Last updated: 2026-12-08 22:13 UTC_
+**Live site: https://mohababoserie.github.io/job-applications-tracker/**
+
+_Last updated: 2026-12-08 22:20 UTC_
 
 | Open matches | CV ready | Sent | Interviews | Offers |
 |:---:|:---:|:---:|:---:|:---:|
