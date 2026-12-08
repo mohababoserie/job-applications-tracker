@@ -1,0 +1,59 @@
+# The daily cloud job search may push its update to a claude/... branch instead of main.
+# This merges such a branch into main (only if it changes the tracker data files) and rebuilds the site.
+name: Publish daily update
+
+on:
+  push:
+    branches: ['claude/**']
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-daily-update
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: Check the branch only changes tracker data
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git fetch origin "$BRANCH"
+          base=$(git merge-base origin/main "origin/$BRANCH")
+          changed=$(git diff --name-only "$base" "origin/$BRANCH")
+          echo "Changed files:"; echo "$changed"
+          bad=$(echo "$changed" | grep -v -E '^(tracker\.csv|README\.md|data\.json)$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::Branch changes files other than tracker.csv, README.md and data.json: $bad"
+            exit 1
+          fi
+
+      - name: Merge into main
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit "origin/$BRANCH" || {
+            # Data files clash: take the branch's tracker.csv and rebuild README.md + data.json from it.
+            git checkout --theirs tracker.csv README.md data.json 2>/dev/null || true
+            node agent/update_site.js
+            git add tracker.csv README.md data.json
+            git commit --no-edit
+          }
+          git push origin main
+          git push origin --delete "$BRANCH" || true
+
+      - name: Rebuild the website
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages rebuild request failed; the site updates on the next build."

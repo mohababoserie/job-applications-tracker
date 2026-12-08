@@ -5,7 +5,7 @@ New matches are added every day by a job-search agent; statuses are updated as a
 
 **Live site: https://mohababoserie.github.io/job-applications-tracker/**
 
-_Last updated: 2026-12-08 22:20 UTC_
+_Last updated: 2026-12-08 22:39 UTC_
 
 | Open matches | CV ready | Sent | Interviews | Offers |
 |:---:|:---:|:---:|:---:|:---:|
@@ -13,7 +13,7 @@ _Last updated: 2026-12-08 22:20 UTC_
 
 - **Open matches**: shortlisted, or tailored CV and cover letter ready.
 - **Sent**: applied, including those that later moved on or closed.
-- **Score**: fit out of 100 (title, industry, experience, location, requirements, freshness).
+- **Score**: fit out of 100 (title, industry, experience, location, requirements, freshness). See [agent/criteria.md](agent/criteria.md).
 
 ## Applications in progress
 _None yet._
