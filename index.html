@@ -3,452 +3,655 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Job Search+ — B2B Sales Manager roles in building materials</title>
-<meta name="description" content="A live tracker of B2B Sales Manager roles in building materials across Egypt and the Gulf, scored for fit and updated daily.">
+<title>Job Search — Sales Manager roles in building materials</title>
+<meta name="description" content="A daily shortlist of B2B and project Sales Manager roles in building materials across Egypt and the Gulf, scored for fit.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --canvas:#e5e4e0; --panel:#f1f0ec; --listing:#f4f4f4; --ink:#1d1d1d; --white:#fff;
-  --rule:rgba(111,111,111,.2); --orbit:#bfbebe;
-  --yellow:#facb0e; --pink:#f06ba8; --blue:#78bae6;
-  --g:19px; --font:"Ataero Retina OB Edition","Inter",Arial,sans-serif;
-  --display:clamp(40px,7.146vw,102.9px);
-  --manifesto:clamp(30px,5.29vw,76.2px);
-  --statement:clamp(24px,3.17vw,45.7px);
-  --listing-display:clamp(76px,18.52vw,266.7px);
-  --ease:cubic-bezier(.165,.84,.44,1);
+  --blue:#3ba6f1; --blue-edge:#3398e1; --blue-ink:#236796; --blue-mark:rgba(59,166,241,.3); --blue-wash:rgba(59,166,241,.1);
+  --ink:#0c0a09; --body:#78716c; --secondary:#78726d; --muted:#a8a29e; --pale:#d6d3d1; --edge:rgba(214,211,209,.5);
+  --soft:#f5f5f4; --canvas:#fafaf9; --card:#fff; --on-blue:#f8fafc; --green:#22c55e; --ochre:#d9a75b; --lavender:#a99be8;
+  --head:"roobert","DM Sans",sans-serif; --text:"Inter",ui-sans-serif,system-ui,sans-serif;
+  --ease:cubic-bezier(.4,0,.2,1);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
-main,.closing{overflow-x:clip}
-body{margin:0;background:var(--canvas);color:var(--ink);font-family:var(--font);font-weight:400;font-size:15.2px;line-height:1.4;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.up{text-transform:uppercase}
-.label{font-size:15.2px;line-height:1;text-transform:uppercase}
-.eyebrow{font-size:15.2px;line-height:1;letter-spacing:.05em;text-transform:uppercase}
-.micro{font-size:11.4px;line-height:1;letter-spacing:.017em;text-transform:uppercase}
-.outline{display:inline-block;border:1px solid var(--ink);border-radius:6.5px;padding:3px 6.1px;font-size:15.2px;line-height:1;letter-spacing:.05em;text-transform:uppercase}
-:focus-visible{outline:2px solid Highlight;outline-offset:2px}
+body{margin:0;background:var(--canvas);color:var(--body);font-family:var(--text);font-size:14px;line-height:23px;letter-spacing:.004em;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{opacity:.8;text-decoration:underline}
+h1,h2,h3,h4{margin:0;font-family:var(--head);font-weight:400;color:var(--ink)}
+.wrap{max-width:1104px;margin:0 auto;padding:0 40px}
+.section{padding:96px 0 0;position:relative}
+.ink{color:var(--ink)}
+.pale{color:var(--pale)}
+.mark{background:var(--blue-wash);color:var(--blue-ink);border-radius:4px;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl{background:var(--blue-mark);color:var(--ink);border-radius:4px;padding:0 2px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 
-/* ---------- fixed navigation ---------- */
-.nav{position:fixed;inset:0 0 auto 0;z-index:1000;padding:var(--g);display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
-.nav > *{pointer-events:auto}
-.nav::before{content:"";position:absolute;inset:0 0 -36px 0;z-index:-1;background:linear-gradient(var(--canvas) 55%,rgba(229,228,224,0));pointer-events:none;opacity:0;transition:opacity .6s ease}
-.nav.scrolled::before{opacity:1}
-.identity{font-size:30.5px;line-height:1.4;text-decoration:none}
-.identity sup{font-size:.55em}
-.nav-right{display:flex;align-items:center;gap:24px}
-.tlink{position:relative;display:inline-flex;gap:8px;padding-bottom:4.6px;text-decoration:none;font-size:15.2px;line-height:1;text-transform:uppercase}
-.tlink::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--rule)}
-.tlink::before{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--ink);transition:width .6s var(--ease)}
-.tlink:hover::before{width:100%}
-.capsule{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:42px;min-width:171px;padding:0 22px;background:var(--canvas);color:var(--ink);border:1px solid var(--rule);border-radius:95.2px;text-decoration:none;font:inherit;font-size:15.2px;line-height:1;text-transform:uppercase;cursor:pointer;overflow:hidden;white-space:nowrap}
-.capsule .arr{display:inline-block;transition:transform .4s cubic-bezier(.68,-.55,.265,1.55)}
-.capsule:hover .arr{transform:translateX(4px)}
-.capsule:hover .arr.ne{transform:translate(3px,-3px)}
-.dot{position:fixed;left:var(--g);bottom:var(--g);width:10px;height:10px;border-radius:50%;background:var(--ink);z-index:1000}
-.menu-btn{position:fixed;right:var(--g);bottom:var(--g);z-index:1001;width:46px;height:46px;background:var(--canvas);border:1px solid var(--rule);border-radius:9.5px;display:grid;place-content:center;gap:5px;cursor:pointer;padding:0}
-.menu-btn span{display:block;width:18px;height:1px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
-.menu-btn[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.menu-btn[aria-expanded=true] span:nth-child(2){opacity:0}
-.menu-btn[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.menu{position:fixed;right:var(--g);bottom:calc(var(--g) + 56px);z-index:1001;background:var(--panel);border:1px solid var(--rule);border-radius:9.5px;padding:22.9px;display:flex;flex-direction:column;gap:15.2px;min-width:220px}
-.menu[hidden]{display:none}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 24px;border-radius:8px;font:500 14px/20px var(--text);letter-spacing:.004em;cursor:pointer;white-space:nowrap;transition:background-color .15s var(--ease),color .15s var(--ease);text-decoration:none!important}
+.btn:hover{opacity:1}
+.btn-primary{background-color:var(--blue);background-image:linear-gradient(rgba(255,255,255,.1),rgba(0,0,0,0));border:1px solid var(--blue-edge);color:var(--on-blue);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -2px 1px rgba(10,85,138,.14),0 1px 2px rgba(0,0,0,.12)}
+.btn-primary:hover{background-color:hsl(205deg 87% 59% / .9)}
+.btn-secondary{background:rgba(120,114,109,.1);color:var(--body);border:0}
+.btn-secondary:hover{background:hsl(25deg 5% 45% / .15);color:hsl(222.2deg 47.4% 11.2%)}
+.btn-sm{height:36px;padding:0 12px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:400px}
+.kbd{font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25)}
 
-/* ---------- orb + orbits ---------- */
-.orbit{position:absolute;border:1px dashed var(--orbit);border-radius:50%;pointer-events:none}
-.orb{position:absolute;border-radius:49% 51% 48% 52% / 52% 48% 52% 48%;overflow:hidden;isolation:isolate;background:#f6efe9;pointer-events:none;
-  box-shadow:inset 0 -28px 60px rgba(70,90,150,.22), inset 0 10px 40px rgba(255,255,255,.6)}
-.orb i{position:absolute;inset:-18%;filter:blur(40px)}
-.orb .l1{background:radial-gradient(circle at 10% 35%,var(--pink) 0,rgba(240,107,168,.55) 22%,transparent 50%)}
-.orb .l2{background:radial-gradient(circle at 80% 10%,var(--yellow) 0,rgba(250,203,14,.5) 22%,transparent 48%)}
-.orb .l3{background:radial-gradient(circle at 65% 95%,var(--blue) 0,rgba(120,186,230,.6) 24%,transparent 52%)}
-.orb .l4{background:radial-gradient(circle at 45% 55%,rgba(255,255,255,.65) 0,rgba(255,255,255,.35) 22%,transparent 46%)}
-.orb .hl{position:absolute;inset:auto;width:18%;height:12%;right:17%;top:13%;border-radius:50%;background:rgba(255,255,255,.85);filter:blur(14px)}
-@media (prefers-reduced-motion:no-preference){
-  .orb{animation:morph 18s ease-in-out infinite alternate}
-  .orb .l1,.orb .l2,.orb .l3{animation:drift 22s ease-in-out infinite alternate}
-  .orb .l2{animation-duration:27s;animation-direction:alternate-reverse}
-  .orb .l3{animation-duration:31s}
-  .orbit{animation:spin 160s linear infinite}
-  .orbit.b{animation-direction:reverse;animation-duration:220s}
-}
-@keyframes morph{0%{border-radius:49% 51% 48% 52% / 52% 48% 52% 48%}100%{border-radius:53% 47% 51% 49% / 47% 53% 48% 52%}}
-@keyframes drift{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(4%,-3%) rotate(18deg)}}
-@keyframes spin{to{transform:rotate(360deg)}}
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,250,249,.86);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px)}
+.nav .wrap{height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font:500 15px/1 var(--head)}
+.brand:hover{opacity:1;text-decoration:none}
+.logo{width:22px;height:22px}
+.links{display:flex;align-items:center;gap:20px}
+.links a{color:var(--body)}
+.links a:hover{color:var(--ink);text-decoration:none;opacity:1}
+.vr{width:1px;height:18px;background:var(--pale)}
+
+/* ---------- pencil atmosphere ---------- */
+.pencil{position:absolute;pointer-events:none;z-index:0}
+.pencil path{fill:none;stroke:#78716c;stroke-opacity:.08;stroke-linecap:round}
 
 /* ---------- hero ---------- */
-.hero{position:relative;height:max(900px,100svh);overflow:hidden}
-.hero .orb{width:560px;height:560px;left:50%;top:50%;transform:translate(-50%,-50%)}
-.hero .orbit.a{width:1000px;height:1000px;left:calc(50% - 520px);top:calc(50% - 480px)}
-.hero .orbit.b{width:1180px;height:1180px;left:calc(50% - 570px);top:calc(50% - 610px)}
-.phrase{position:absolute;margin:0;font-size:var(--display);line-height:1;font-weight:400;text-transform:uppercase;color:var(--canvas);mix-blend-mode:difference;white-space:nowrap}
-.p1{top:15.5%;left:var(--g)}
-.p2{top:45%;right:var(--g)}
-.p3{top:71%;left:15%}
-.cue{position:absolute;right:calc(var(--g) + 70px);bottom:calc(var(--g) + 14px);display:flex;gap:8px}
+.hero{padding-top:96px;position:relative}
+.hero .copy{max-width:780px;position:relative;z-index:1}
+.hero h1{font-size:52px;line-height:58px;letter-spacing:-.0212em}
+.lead{margin:24px 0 0;max-width:680px;font:500 18px/1.5 var(--text);letter-spacing:.003em;color:var(--secondary)}
+.hero .actions{margin-top:24px}
+.proof-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:40px;color:var(--muted);font-size:13px}
+.proof-strip .src{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#a8a29e;letter-spacing:.01em}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(34,197,94,.5)}
+@media (prefers-reduced-motion:no-preference){.live i{animation:ping 2s cubic-bezier(.4,0,.6,1) infinite}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(34,197,94,.45)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 
-/* ---------- shared layout ---------- */
-.section{position:relative;padding:152px var(--g) 0}
-.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g)}
-.inner{max-width:1165px;margin:0 auto}
+.stage-wrap{position:relative;margin-top:48px}
+.stage{position:relative;z-index:1;background:var(--soft);border:1px solid rgba(214,211,209,.3);border-radius:8px;box-shadow:0 4px 80px rgba(0,0,0,.15);padding:16px;overflow:hidden}
+.leaner{position:absolute;z-index:2;right:56px;top:-96px;width:132px;height:auto}
+.app-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 4px 14px}
+.tabs{display:flex;gap:4px;background:#ecebea;border-radius:8px;padding:3px}
+.tabs span{padding:3px 10px;border-radius:6px;font-size:12px;line-height:20px;color:var(--body)}
+.tabs span.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.app-meta{font-size:12px;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.panel{background:#fff;border:1px solid var(--edge);border-radius:8px;padding:14px 16px}
+.kpi .k{font-size:12px;line-height:16px;color:var(--body)}
+.kpi .v{margin-top:6px;font:400 28px/1 var(--head);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.kpi .s{margin-top:6px;font-size:11.5px;line-height:16px;color:var(--muted)}
+.app-body{display:grid;grid-template-columns:1.1fr 1fr;gap:12px;margin-top:12px}
+.panel h4{font:500 13px/18px var(--text);color:var(--ink);letter-spacing:0;margin-bottom:12px;display:flex;justify-content:space-between}
+.panel h4 span{font-weight:400;color:var(--muted)}
+.top-row{display:grid;grid-template-columns:1fr 120px 40px;align-items:center;gap:12px;padding:7px 0;border-top:1px solid #f0efee;font-size:12.5px;line-height:18px}
+.top-row:first-of-type{border-top:0}
+.top-row .t{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-row .c{display:block;color:var(--muted);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:6px;background:#eef5fb;border-radius:3px;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--blue);border-radius:3px}
+.top-row .n{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.chart{display:flex;align-items:flex-end;gap:12px;height:150px;padding:6px 4px 0;border-bottom:1px solid #f0efee}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+.chart .col b{width:100%;max-width:46px;background:linear-gradient(var(--blue),#62b7f4);border-radius:5px 5px 2px 2px;min-height:3px}
+.chart .col span{font-size:11.5px;color:var(--ink);font-variant-numeric:tabular-nums}
+.chart-x{display:flex;gap:12px;padding:6px 4px 0}
+.chart-x span{flex:1;text-align:center;font-size:11.5px;color:var(--muted)}
 
-/* manifesto */
-.manifesto{grid-column:3 / 13;margin:0;font-size:var(--manifesto);line-height:1;text-transform:uppercase;font-weight:400}
-.support{margin-top:76px;row-gap:30.5px}
-.support .sum{grid-column:3 / 6;font-size:15.2px;line-height:1.4;text-transform:uppercase}
-.support .txt{grid-column:8 / 12;margin:0;letter-spacing:.013em}
-.section .orb.drift{width:820px;height:820px;right:-330px;top:60px;opacity:.9}
-.section .orbit.drift{width:1200px;height:1200px;right:-560px;top:-140px}
+/* ---------- headings ---------- */
+.h2{font-size:32px;line-height:1.25;letter-spacing:-.025em}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 40px;margin-top:16px}
+.intro p{margin:0;font-size:16px;line-height:27px;letter-spacing:.003em}
 
-/* ledger */
-.ledger-wrap{grid-column:1 / 13;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g)}
-.rail{grid-column:1 / 4;display:flex;flex-direction:column;align-items:flex-start;gap:8px;align-self:start;position:sticky;top:90px}
-.rail sup{font-size:11.4px;margin-left:2px}
-.ledger{grid-column:4 / 13;list-style:none;margin:0;padding:0}
-.lrow{display:grid;grid-template-columns:60px 1fr auto;align-items:baseline;gap:var(--g);padding:22px 0 30.5px;border-top:1px solid var(--rule)}
-.lrow:last-child{border-bottom:1px solid var(--rule)}
-.lrow .name{font-size:30.5px;line-height:1.2;text-transform:uppercase}
-.lrow .detail{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 22px;text-align:right}
-.lrow .detail span{white-space:nowrap}
-.lrow sup{font-size:11.4px;letter-spacing:.017em;margin-left:3px;vertical-align:super;line-height:0}
+/* ---------- feature cards ---------- */
+.mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.mosaic.three{grid-template-columns:repeat(3,1fr);margin-top:16px}
+.card{position:relative;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--edge);border-radius:10px;padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.05);overflow:hidden}
+.card .ic{width:20px;height:20px;color:var(--blue)}
+.card h3{margin-top:12px;font-size:20px;line-height:1.2;letter-spacing:-.005em}
+.card p{margin:8px 0 0}
+.tag{position:absolute;top:22px;right:22px;font-size:11.5px;line-height:18px;padding:1px 8px;border-radius:6px;background:var(--soft);color:var(--body)}
+.frag{margin:24px -24px -24px;padding:20px 24px 24px;background:linear-gradient(#fff,var(--soft) 30%);border-top:1px solid #f0efee}
+.funnel{display:flex;flex-direction:column;gap:8px}
+.f-row{display:grid;grid-template-columns:92px 1fr 28px;align-items:center;gap:10px;font-size:12.5px;line-height:18px}
+.f-row .l{color:var(--body)}
+.f-row .track{height:22px;background:#fff;border:1px solid #efeeec;border-radius:6px;overflow:hidden}
+.f-row .track b{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#7cc4f6);border-radius:5px;min-width:3px}
+.f-row .track b.zero{background:#e7e5e4}
+.f-row .n{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.tilt{transform:rotate(-1.2deg);transform-origin:left top}
 
-/* colour declaration */
-.declare{position:relative;border-radius:30.5px;box-shadow:0 0 0 .4px var(--rule);overflow:clip;min-height:560px;padding:45.7px;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
-.declare::before{content:"";position:absolute;inset:-10%;z-index:-2;
-  background:
-   radial-gradient(60% 70% at 12% 20%,rgba(120,186,230,.95),transparent 60%),
-   radial-gradient(55% 60% at 88% 85%,rgba(250,203,14,.95),transparent 62%),
-   radial-gradient(50% 55% at 70% 25%,rgba(240,107,168,.55),transparent 60%),
-   radial-gradient(45% 50% at 40% 70%,rgba(255,255,255,.95),transparent 65%),
-   linear-gradient(255deg,var(--yellow),#f6b5cf 35%,var(--blue) 70%,#fff);
-  filter:blur(30px)}
-.declare::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.12)}
-.declare h2{margin:0;max-width:980px;font-size:var(--statement);line-height:1;font-weight:400;text-transform:uppercase}
-.declare .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g)}
-.declare .foot p{margin:0;max-width:430px;letter-spacing:.013em}
-.plus{font-size:30px;line-height:1}
+/* ---------- roles ---------- */
+.roles-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:2px;background:#efeeec;border-radius:8px;padding:3px}
+.seg button{border:0;background:transparent;font:500 13px/20px var(--text);color:var(--body);padding:5px 12px;border-radius:6px;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.seg button sup{font-size:10.5px;font-weight:400;color:var(--muted);margin-left:3px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.select{appearance:none;-webkit-appearance:none;height:36px;border-radius:8px;border:0;background:rgba(120,114,109,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2378716c' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;padding:0 34px 0 12px;font:500 13px/20px var(--text);color:var(--body);cursor:pointer}
+.list{margin-top:24px;background:#fff;border:1px solid var(--edge);border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.05);overflow:hidden}
+.role{display:grid;grid-template-columns:56px minmax(0,1fr) 150px 120px auto;gap:20px;align-items:center;padding:18px 24px;border-top:1px solid #f0efee}
+.role:first-child{border-top:0}
+.ring{--p:0;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--blue) calc(var(--p)*1%),#eef0f2 0);position:relative}
+.ring::before{content:"";position:absolute;inset:4px;border-radius:50%;background:#fff}
+.ring span{position:relative;font:500 14px/1 var(--head);color:var(--ink);font-variant-numeric:tabular-nums}
+.role .t{font:400 16.5px/1.3 var(--head);letter-spacing:-.005em;color:var(--ink)}
+.role .co{margin-top:2px;font-size:13px;line-height:20px}
+.role .note{margin-top:6px;font-size:13px;line-height:20px;color:var(--muted)}
+.role .where{font-size:13px;line-height:20px;color:var(--body)}
+.role .where small{display:block;color:var(--muted);font-size:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;line-height:20px;padding:1px 10px 1px 8px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--muted)}
+.pill.tailored::before{background:var(--ochre)}
+.pill.shortlisted::before{background:var(--blue)}
+.pill.applied::before,.pill.interview::before{background:#8b5cf6}
+.pill.offer::before{background:var(--green)}
+.role .go{font:500 13px/20px var(--text);white-space:nowrap}
+.empty{padding:40px 24px;text-align:center;color:var(--muted)}
 
-/* listings */
-.listing-head{position:relative}
-.big{margin:0;font-size:var(--listing-display);line-height:.8;font-weight:400;text-transform:uppercase}
-.big .r{display:block;text-align:right}
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 30.5px}
-.chip{height:42px;min-width:0;padding:0 18px}
-.chip sup{font-size:11.4px;margin-left:3px}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
-.select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 22px) 18px,calc(100% - 17px) 18px;background-size:5px 5px;background-repeat:no-repeat}
-.stack{position:relative;margin-top:calc(var(--listing-display) * -.42);display:flex;flex-direction:column;gap:16px;z-index:2}
-.opp{display:flex;flex-direction:column;gap:15.2px;background:var(--listing);border:1px solid var(--rule);border-radius:9.5px;padding:22.9px}
-.opp .top{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--g)}
-.opp .who{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
-.opp h3{margin:0;font-size:clamp(22px,2.38vw,34.3px);line-height:1;font-weight:400;text-transform:uppercase;overflow-wrap:anywhere}
-.opp .co{font-size:15.2px;line-height:1.2;text-transform:uppercase}
-.opp .act{display:flex;align-items:center;gap:22px;flex-shrink:0}
-.score{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.score b{font-weight:400;font-size:clamp(22px,2.38vw,34.3px);line-height:1;font-variant-numeric:tabular-nums}
-.opp .meta{display:flex;flex-wrap:wrap;gap:8px 30.5px;padding-top:15.2px;border-top:1px solid var(--rule)}
-.opp .meta div{display:flex;flex-direction:column;gap:6px}
-.opp .meta .note{flex:1 1 280px;font-size:15.2px;line-height:1.4;letter-spacing:.013em}
-.st{display:inline-flex;align-items:center;gap:7px}
-.st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orbit)}
-.st.tailored::before{background:var(--yellow)}
-.st.applied::before,.st.interview::before{background:var(--blue)}
-.st.offer::before{background:var(--pink)}
-.empty{padding:45.7px 22.9px;background:var(--listing);border:1px solid var(--rule);border-radius:9.5px}
-.listing-orb{width:640px;height:640px;left:-300px;top:340px;opacity:.85}
+/* ---------- stickers ---------- */
+.center{text-align:center}
+.center .sub{margin:16px auto 0;max-width:560px;font-size:16px;line-height:27px}
+.stickers{display:flex;flex-direction:column;align-items:center;margin-top:40px}
+.stickers .row{display:flex;justify-content:center}
+.stickers .row + .row{margin-top:-10px}
+.slip{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:128px;height:72px;margin:0 -6px;background:#fff;border:1px solid var(--edge);border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.05);font:500 14px/1.2 var(--head);color:var(--ink)}
+.slip small{font:400 11.5px/1.2 var(--text);color:var(--muted)}
 
-/* closing */
-.closing{position:relative;padding:76px var(--g) var(--g);min-height:666px;overflow:hidden;margin-top:152px}
-.closing .orbit.a{width:1100px;height:1100px;right:-300px;top:-80px}
-.closing .orbit.b{width:900px;height:900px;left:-260px;top:120px}
-.closing .grid{position:relative;row-gap:45.7px}
-.invite{grid-column:1 / 8;margin:0;font-size:var(--display);line-height:1;font-weight:400;text-transform:uppercase}
-.invite .line{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.cta{height:75px;width:305px;border-radius:9999px;font-size:24.4px;justify-content:center;gap:14px}
-.footnav{grid-column:9 / 13;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--g);align-self:start;padding-top:12px}
-.footnav h4{margin:0 0 15.2px;font-weight:400;color:rgba(29,29,29,.74)}
-.footnav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:15.2px;align-items:flex-start}
-.closing .bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g);margin-top:110px;position:relative}
-.closing .utils{display:flex;flex-direction:column;gap:8px;padding-left:24px}
-.bigid{font-size:clamp(44px,4.87vw,70.1px);line-height:.8;padding-right:62px}
-.bigid sup{font-size:.5em}
+/* ---------- interlude ---------- */
+.interlude{text-align:center;position:relative}
+.interlude svg.scene{display:block;width:min(620px,100%);height:auto;margin:0 auto 8px;position:relative;z-index:1}
+.interlude .sub{margin:16px auto 0;max-width:540px;font-size:16px;line-height:27px}
+.interlude .actions{margin:24px auto 0}
+.interlude .small{margin-top:12px;font-size:12.5px;color:var(--muted)}
+.speed{position:absolute;inset:0;pointer-events:none}
+
+/* ---------- questions ---------- */
+.qa{max-width:700px;margin-top:24px}
+.q{display:flex;align-items:center;gap:12px;width:100%;padding:16px 0;background:none;border:0;text-align:left;cursor:pointer;font:500 16px/27px var(--head);color:var(--ink);transition:all .15s var(--ease)}
+.q svg{flex:none;width:24px;height:16px;color:var(--blue);transition:transform .15s var(--ease)}
+.q[aria-expanded=true] svg{transform:rotate(180deg)}
+.a{padding:0 0 16px 36px;max-width:664px}
+.a[hidden]{display:none}
+.a p{margin:0}
+
+/* ---------- closing ---------- */
+.closing{position:relative;display:grid;grid-template-columns:minmax(0,600px) 1fr;gap:24px;background:#fff;border:1px solid var(--edge);border-radius:10px;padding:40px 24px 32px 40px;box-shadow:0 4px 16px rgba(0,0,0,.05);overflow:visible;margin-top:96px}
+.closing .h2 .pale{display:block}
+.closing p{margin:16px 0 0;font-size:16px;line-height:27px;max-width:520px}
+.closing .actions{margin-top:24px}
+.closing .art{position:relative;margin-top:-80px;align-self:end;justify-self:end;width:370px;max-width:100%}
+.closing .art svg{display:block;width:100%;height:auto}
+
+/* ---------- footer ---------- */
+.footer{padding:96px 0 40px}
+.fgrid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:24px}
+.fbrand{grid-column:span 2}
+.fbrand p{margin:10px 0 0;max-width:230px}
+.fcols{grid-column:4 / 9;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fcols h4{font:500 14px/23px var(--text);color:var(--ink);margin-bottom:8px}
+.fcols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.fcols a{color:var(--body)}
+.fcols a:hover{color:var(--ink)}
+.baseline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:96px;color:var(--muted);font-size:13px}
 
 /* ---------- responsive ---------- */
-@media (max-width:991px){
-  .manifesto{grid-column:1 / 13}
-  .support .sum{grid-column:1 / 6}
-  .support .txt{grid-column:7 / 13}
-  .rail{grid-column:1 / 13;position:static;flex-direction:row;align-items:center;margin-bottom:30.5px}
-  .ledger{grid-column:1 / 13}
-  .invite{grid-column:1 / 13}
-  .footnav{grid-column:1 / 13;max-width:573px}
+@media (max-width:1023px){
+  .leaner{right:24px}
+  .app-body{grid-template-columns:1fr}
+  .role{grid-template-columns:56px minmax(0,1fr) 140px auto}
+  .role .where{grid-column:2;grid-row:2}
+  .role .st{grid-column:3}
+  .fcols{grid-column:1 / 9}
+  .fbrand{grid-column:1 / 9}
 }
 @media (max-width:767px){
-  .nav-right .tlink{display:none}
-  .dot{display:none}
-  .identity{font-size:22px}
-  .hero{height:max(680px,100svh)}
-  .hero .orb{width:300px;height:300px}
-  .hero .orbit.a{width:560px;height:560px;left:calc(50% - 290px);top:calc(50% - 270px)}
-  .hero .orbit.b{width:680px;height:680px;left:calc(50% - 330px);top:calc(50% - 350px)}
-  .p1{top:20%}
-  .p2{top:44%}
-  .p3{top:66%;left:var(--g)}
-  .phrase{font-size:clamp(36px,11vw,64px)}
-  .section{padding-top:96px}
-  .support .sum,.support .txt{grid-column:1 / 13}
-  .support{margin-top:45.7px}
-  .lrow{grid-template-columns:36px 1fr;padding:18px 0 22px}
-  .lrow .detail{grid-column:2;justify-content:flex-start;text-align:left}
-  .lrow .name{font-size:24px}
-  .declare{padding:30.5px;min-height:460px}
-  .opp .top{flex-direction:column}
-  .opp .act{width:100%;justify-content:space-between}
-  .score{align-items:flex-start}
-  .stack{margin-top:calc(var(--listing-display) * -.3)}
-  .cta{width:auto;height:60px;font-size:19px;padding:0 26px}
-  .closing .bottom{flex-direction:column;align-items:flex-start;gap:30.5px}
-  .bigid{padding-right:0}
-  .section .orb.drift{width:420px;height:420px;right:-200px}
-  .listing-orb{width:380px;height:380px;left:-200px}
+  .wrap{padding:0 20px}
+  .links .hide-sm{display:none}
+  .links .vr{display:none}
+  .hero{padding-top:56px}
+  .hero h1{font-size:36px;line-height:42px}
+  .lead{font-size:16.5px}
+  .leaner{width:96px;top:-70px;right:12px}
+  .app-top{flex-wrap:wrap}
+  .app-meta{white-space:nowrap}
+  .kbd,.proof-strip .sep{display:none}
+  .stage{padding:12px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .intro{grid-template-columns:1fr}
+  .mosaic,.mosaic.three{grid-template-columns:1fr}
+  .h2{font-size:26px}
+  .role{grid-template-columns:48px minmax(0,1fr);gap:8px 14px;padding:16px}
+  .ring{width:44px;height:44px}
+  .role .where,.role .st,.role .go{grid-column:2;grid-row:auto}
+  .closing{grid-template-columns:1fr;padding:28px 20px}
+  .closing .art{margin-top:0;justify-self:center;width:280px}
+  .fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .slip{width:104px;height:64px}
+  .section{padding-top:72px}
+  .pencil{display:none}
 }
-@media (max-width:479px){
-  .footnav{grid-template-columns:1fr 1fr}
-  .cue{display:none}
+@media (max-width:639px){
+  .actions{grid-template-columns:1fr;gap:8px;max-width:none}
 }
 </style>
 </head>
 <body>
 
 <header class="nav">
-  <a class="identity" href="#top">Job Search<sup>+</sup></a>
-  <nav class="nav-right" aria-label="Main">
-    <a class="tlink" href="#roles">Roles</a>
-    <a class="tlink" href="#pipeline">Pipeline</a>
-    <a class="capsule" href="https://github.com/mohababoserie/job-applications-tracker" target="_blank" rel="noopener">GitHub <span class="arr ne">↗</span></a>
-  </nav>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Job Search home">
+      <svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#3ba6f1"/><path d="M7 12.5l3.2 3.2L17 8.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Job Search
+    </a>
+    <nav class="links" aria-label="Main">
+      <a class="hide-sm" href="#roles">Roles</a>
+      <a class="hide-sm" href="#pipeline">Pipeline</a>
+      <a class="hide-sm" href="#questions">Questions</a>
+      <span class="vr" aria-hidden="true"></span>
+      <a class="btn btn-primary btn-sm" href="https://github.com/mohababoserie/job-applications-tracker" target="_blank" rel="noopener">View on GitHub</a>
+    </nav>
+  </div>
 </header>
-<span class="dot" aria-hidden="true"></span>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
-<nav class="menu" id="menu" hidden aria-label="Sections">
-  <a class="tlink" href="#top">Start</a>
-  <a class="tlink" href="#about">About the search</a>
-  <a class="tlink" href="#pipeline">Pipeline</a>
-  <a class="tlink" href="#roles">Roles</a>
-  <a class="tlink" href="tracker.csv">Download CSV <span>↓</span></a>
-</nav>
 
 <main id="top">
-  <!-- 1. Visual promise -->
-  <section class="hero" aria-label="Introduction">
-    <span class="orbit b" aria-hidden="true"></span>
-    <span class="orbit a" aria-hidden="true"></span>
-    <div class="orb" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><i class="hl"></i></div>
-    <h1 class="phrase p1">Finding the</h1>
-    <p class="phrase p2" aria-hidden="false">next big</p>
-    <p class="phrase p3">sales role</p>
-    <a class="cue label" href="#about" style="text-decoration:none">Scroll <span>↓</span></a>
-  </section>
-
-  <!-- 2. Positioning -->
-  <section class="section" id="about">
-    <div class="orb drift" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><i class="hl"></i></div>
-    <span class="orbit drift" aria-hidden="true"></span>
-    <div class="grid" style="position:relative">
-      <h2 class="manifesto">B2B sales + building materials. New roles found, scored and tracked every day.</h2>
-    </div>
-    <div class="grid support" style="position:relative">
-      <p class="sum">Project &amp; B2B Sales Manager roles<br>Egypt first, then the Gulf<br>Updated <span data-updated>—</span></p>
-      <p class="txt">Every morning a job-search agent reads new Sales Manager posts on Bayt and LinkedIn. Each role is scored out of 100 for fit, and the best new matches are added here. As applications move from shortlist to interview, their status changes on this page.</p>
-    </div>
-  </section>
-
-  <!-- 3. Pipeline ledger -->
-  <section class="section" id="pipeline">
-    <div class="grid">
-      <div class="ledger-wrap">
-        <div class="rail">
-          <span class="eyebrow">Pipeline</span>
-          <span class="outline">All roles<sup data-total>—</sup></span>
+  <!-- ========== Promise + product stage ========== -->
+  <section class="hero">
+    <svg class="pencil" style="left:-140px;top:40px" width="360" height="560" viewBox="0 0 360 560" aria-hidden="true"><path stroke-width="8" d="M40 40 C220 10 330 140 250 250 C190 330 60 300 90 220 C120 140 300 200 300 330 C300 450 160 520 20 500"/></svg>
+    <svg class="pencil" style="right:-160px;top:120px" width="380" height="520" viewBox="0 0 380 520" aria-hidden="true"><path stroke-width="7" d="M350 30 C160 40 60 150 140 240 C210 320 330 270 300 200 C270 130 90 190 100 330 C110 440 260 500 360 470"/></svg>
+    <div class="wrap">
+      <div class="copy">
+        <h1>Sales Manager roles in building materials, <span class="mark">scored every day</span></h1>
+        <p class="lead">A daily shortlist of B2B and project sales roles across Egypt and the Gulf. Every post gets a fit score out of 100, and the best new matches land here each morning.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#roles">See open roles <span class="kbd" aria-hidden="true">R</span></a>
+          <a class="btn btn-secondary" href="tracker.csv" download>Download CSV <span aria-hidden="true">↓</span></a>
         </div>
-        <ol class="ledger" data-ledger aria-live="polite">
-          <li class="lrow"><span class="micro">01</span><span class="name">Loading</span><span class="detail micro">—</span></li>
-        </ol>
+        <div class="proof-strip">
+          <span>Sources</span><span class="src">bayt</span><span class="src">LinkedIn</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span class="live"><i aria-hidden="true"></i>Updated <span data-updated>—</span></span>
+        </div>
+      </div>
+
+      <div class="stage-wrap">
+        <!-- ink figure leaning over the product stage -->
+        <svg class="leaner" viewBox="0 0 140 124" aria-hidden="true">
+          <path d="M28 123 C30 96 44 74 70 72 C96 74 110 96 112 123 Z" fill="#1c1917"/>
+          <path d="M44 90 l-6 14 M54 84 l-6 16 M88 86 l6 14 M98 92 l5 12" stroke="#57534e" stroke-width=".9" stroke-linecap="round"/>
+          <path d="M60 60 L60 74 Q70 79 80 74 L80 60" fill="#f1e2d3" stroke="#0c0a09" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M51 37 C50 20 89 19 89 38 C89 55 81 64 70 64 C59 64 51 55 51 37 Z" fill="#f3e5d8" stroke="#0c0a09" stroke-width="1.6"/>
+          <path d="M47 39 C42 16 66 5 83 12 C96 18 97 33 91 42 C88 31 80 26 70 27 C60 28 54 33 47 39 Z" fill="#0c0a09"/>
+          <path d="M84 14 c6 -6 12 -4 14 1" fill="none" stroke="#0c0a09" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="62" cy="43" r="5.6" fill="none" stroke="#0c0a09" stroke-width="1.5"/>
+          <circle cx="78" cy="43" r="5.6" fill="none" stroke="#0c0a09" stroke-width="1.5"/>
+          <path d="M67.6 43 h4.8" stroke="#0c0a09" stroke-width="1.4"/>
+          <path d="M65 54 q5 3.5 10 0" fill="none" stroke="#0c0a09" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M14 123 C22 108 46 104 66 110 C90 104 116 108 126 123 Z" fill="#292524" stroke="#0c0a09" stroke-width="1.4" stroke-linejoin="round"/>
+          <ellipse cx="38" cy="119" rx="10" ry="5" fill="#f3e5d8" stroke="#0c0a09" stroke-width="1.3"/>
+          <ellipse cx="102" cy="119" rx="10" ry="5" fill="#f3e5d8" stroke="#0c0a09" stroke-width="1.3"/>
+        </svg>
+
+        <div class="stage" role="img" aria-label="Overview of the job search: totals, roles by market and top matches">
+          <div class="app-top">
+            <div class="tabs" aria-hidden="true"><span class="on">Overview</span><span>Roles</span><span>Markets</span><span>History</span></div>
+            <span class="app-meta">Last update <span data-updated-short>—</span></span>
+          </div>
+          <div class="kpis">
+            <div class="panel kpi"><div class="k">Open matches</div><div class="v" data-k="open">—</div><div class="s">Shortlisted or CV ready</div></div>
+            <div class="panel kpi"><div class="k">CV ready</div><div class="v" data-k="ready">—</div><div class="s">Tailored CV + cover letter</div></div>
+            <div class="panel kpi"><div class="k">Sent</div><div class="v" data-k="sent">—</div><div class="s">Applied, any stage after</div></div>
+            <div class="panel kpi"><div class="k">Interviews</div><div class="v" data-k="interviews">—</div><div class="s">Interview or offer</div></div>
+          </div>
+          <div class="app-body">
+            <div class="panel">
+              <h4>Top matches <span>fit score</span></h4>
+              <div data-top></div>
+            </div>
+            <div class="panel">
+              <h4>Open roles by market <span>count</span></h4>
+              <div class="chart" data-chart></div>
+              <div class="chart-x" data-chart-x></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. Colour declaration -->
-  <section class="section" aria-label="How roles are scored">
-    <div class="declare">
-      <h2>Every role is scored out of 100 for title, industry, experience, location + what the post asks for.</h2>
-      <div class="foot">
-        <p>Only roles scoring 55 or more make the list. Jobs in Egypt score highest on location; roles abroad score well when they clearly hire candidates from Egypt.</p>
-        <span class="plus" aria-hidden="true">+</span>
+  <!-- ========== Where things stand ========== -->
+  <section class="section" id="pipeline">
+    <div class="wrap">
+      <h2 class="h2">Where things stand. <span class="pale">Every role, from shortlist to offer.</span></h2>
+      <div class="intro">
+        <p>Each role moves through the same steps: it's shortlisted when it scores well, gets a tailored CV and cover letter when it's a strong match, then moves to applied, interview and offer.</p>
+        <p>Roles that don't fit are kept as skipped, with the reason, so <span class="hl">the same post is never read twice</span>.</p>
+      </div>
+      <div class="mosaic">
+        <article class="card">
+          <div>
+            <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h14l-5 6v5l-4 2v-7L3 4z" fill="currentColor"/></svg>
+            <h3>Track every stage</h3>
+            <span class="tag">Live</span>
+            <p>Statuses change as applications move on, so this view always shows what's open, what's sent and what's closed.</p>
+          </div>
+          <div class="frag"><div class="funnel tilt" data-funnel></div></div>
+        </article>
+        <article class="card">
+          <div>
+            <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h14M10 2.8c2.4 2.2 2.4 12.2 0 14.4M10 2.8c-2.4 2.2-2.4 12.2 0 14.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            <h3>See where the roles are</h3>
+            <span class="tag">Egypt first</span>
+            <p>Egypt comes first, then jobs abroad that hire candidates from Egypt: Saudi Arabia, Qatar, Kuwait, Oman and Bahrain.</p>
+          </div>
+          <div class="frag"><div class="funnel" data-markets></div></div>
+        </article>
+      </div>
+      <div class="mosaic three">
+        <article class="card">
+          <div>
+            <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2l2.4 5 5.4.6-4 3.7 1.1 5.4L10 14l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z" fill="currentColor"/></svg>
+            <h3>Scored for fit</h3>
+            <p>Up to 100 points for title, industry, experience, location, requirements and freshness. Below 55 is skipped.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 6v4.5l3 1.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <h3>New matches every morning</h3>
+            <p>A job-search agent reads new posts each day and adds up to ten of the best new matches.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <svg class="ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0l-3.5-3.5M10 12l3.5-3.5M4 15.5h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Open data</h3>
+            <p>Every role is in a plain file you can open in Excel. <a href="tracker.csv" download>Download tracker.csv ↗</a></p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- 5. Roles -->
+  <!-- ========== Roles ========== -->
   <section class="section" id="roles">
-    <div class="orb listing-orb" aria-hidden="true"><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><i class="hl"></i></div>
-    <div class="inner listing-head">
-      <div class="filters" role="group" aria-label="Filter roles">
-        <button class="capsule chip" type="button" data-filter="open" aria-pressed="true">Open<sup data-c="open"></sup></button>
-        <button class="capsule chip" type="button" data-filter="progress" aria-pressed="false">In progress<sup data-c="progress"></sup></button>
-        <button class="capsule chip" type="button" data-filter="closed" aria-pressed="false">Closed<sup data-c="closed"></sup></button>
-        <button class="capsule chip" type="button" data-filter="skipped" aria-pressed="false">Skipped<sup data-c="skipped"></sup></button>
-        <button class="capsule chip" type="button" data-filter="all" aria-pressed="false">All<sup data-c="all"></sup></button>
-        <select class="capsule chip select" data-country aria-label="Country"><option value="">All countries</option></select>
+    <div class="wrap">
+      <div class="roles-head">
+        <h2 class="h2">The roles. <span class="pale">Best fit first.</span></h2>
+        <div class="filters">
+          <div class="seg" role="group" aria-label="Filter roles">
+            <button type="button" data-filter="open" aria-pressed="true">Open<sup data-c="open"></sup></button>
+            <button type="button" data-filter="progress" aria-pressed="false">In progress<sup data-c="progress"></sup></button>
+            <button type="button" data-filter="closed" aria-pressed="false">Closed<sup data-c="closed"></sup></button>
+            <button type="button" data-filter="skipped" aria-pressed="false">Skipped<sup data-c="skipped"></sup></button>
+            <button type="button" data-filter="all" aria-pressed="false">All<sup data-c="all"></sup></button>
+          </div>
+          <select class="select" data-country aria-label="Country"><option value="">All countries</option></select>
+        </div>
       </div>
-      <h2 class="big"><span>Open</span><span class="r">roles</span></h2>
-      <div class="stack" data-stack aria-live="polite"></div>
+      <div class="list" data-list aria-live="polite"><div class="empty">Loading roles…</div></div>
+    </div>
+  </section>
+
+  <!-- ========== Where roles come from ========== -->
+  <section class="section center">
+    <div class="wrap">
+      <h2 class="h2">Where the roles come from</h2>
+      <p class="sub">Public job posts only. Every role links to its original post, so check it's still open before you apply.</p>
+      <div class="stickers" aria-label="Sources and markets">
+        <div class="row">
+          <span class="slip" style="transform:rotate(-8deg)">bayt<small>Job board</small></span>
+          <span class="slip" style="transform:rotate(5deg)">LinkedIn<small>Job search</small></span>
+          <span class="slip" style="transform:rotate(-3deg)">Egypt<small>Home market</small></span>
+          <span class="slip" style="transform:rotate(9deg)">Saudi Arabia<small>Abroad</small></span>
+        </div>
+        <div class="row">
+          <span class="slip" style="transform:rotate(6deg)">Qatar<small>Abroad</small></span>
+          <span class="slip" style="transform:rotate(-10deg)">Kuwait<small>Abroad</small></span>
+          <span class="slip" style="transform:rotate(4deg)">Oman · Bahrain<small>Abroad</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Illustrated interlude ========== -->
+  <section class="section interlude">
+    <svg class="speed" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true">
+      <g stroke-linecap="round" stroke-width="1.2" fill="none">
+        <path d="M150 120 l70 22" stroke="#3ba6f1" opacity=".5"/><path d="M120 200 l90 10" stroke="#a8a29e" opacity=".6"/><path d="M170 300 l60 -8" stroke="#3ba6f1" opacity=".4"/>
+        <path d="M1050 110 l-70 24" stroke="#a8a29e" opacity=".6"/><path d="M1080 210 l-95 6" stroke="#3ba6f1" opacity=".5"/><path d="M1030 300 l-60 -12" stroke="#a8a29e" opacity=".5"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <svg class="scene" viewBox="0 0 620 250" aria-hidden="true">
+        <!-- ground -->
+        <path d="M60 236 C200 232 420 240 560 234" fill="none" stroke="#0c0a09" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+        <!-- stacked boxes left -->
+        <g stroke="#5c4320" stroke-width="1.4" stroke-linejoin="round">
+          <path d="M120 236 V178 H210 V236 Z" fill="#d9a75b"/><path d="M120 178 l12 -14 h90 l-12 14" fill="#e6bd7c"/><path d="M210 178 l12 -14 V222 l-12 14" fill="#c48f42"/>
+          <path d="M138 178 V140 H196 V178" fill="#d9a75b"/><path d="M138 140 l10 -11 h58 l-10 11" fill="#e6bd7c"/><path d="M196 140 l10 -11 V167 l-10 11" fill="#c48f42"/>
+        </g>
+        <path d="M150 205 h44 M150 212 h30" stroke="#5c4320" stroke-width="1" opacity=".6"/>
+        <!-- open box right with job slips -->
+        <g stroke="#0c0a09" stroke-width="1.2" stroke-linejoin="round">
+          <rect x="452" y="150" width="38" height="50" rx="3" fill="#fff" transform="rotate(-12 471 175)"/>
+          <rect x="478" y="146" width="38" height="50" rx="3" fill="#fff" transform="rotate(9 497 171)"/>
+          <path d="M459 160 h20 M460 167 h14 M486 160 h20 M486 167 h16" stroke="#3ba6f1" stroke-width="1.4" transform="rotate(-4 480 165)"/>
+        </g>
+        <g stroke="#5c4320" stroke-width="1.4" stroke-linejoin="round">
+          <path d="M432 236 V182 H532 V236 Z" fill="#d9a75b"/><path d="M432 182 l-16 -20 l22 -4 l12 24" fill="#e6bd7c"/><path d="M532 182 l16 -20 l-22 -4 l-12 24" fill="#e6bd7c"/>
+        </g>
+        <path d="M450 210 l20 -6 M455 222 l26 -8" stroke="#5c4320" stroke-width=".9" opacity=".5"/>
+        <!-- figure carrying a box -->
+        <g stroke="#0c0a09" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M292 168 l-8 64 h14 l8 -52 l8 52 h14 l-6 -64 z" fill="#1c1917" stroke-width="1.4"/>
+          <path d="M282 232 h18 M316 232 h18" stroke-width="3"/>
+          <path d="M280 104 C282 92 296 86 310 86 C326 86 338 92 340 104 L344 170 H276 Z" fill="#d6cdbf" stroke-width="1.5"/>
+          <path d="M290 120 l-6 14 M300 140 l-6 12 M330 118 l5 12 M326 146 l5 10" stroke="#8a7f70" stroke-width=".9"/>
+          <path d="M302 72 L302 86 Q310 91 318 86 L318 72" fill="#f1e2d3" stroke-width="1.4"/>
+          <path d="M291 50 C290 33 330 32 330 51 C330 68 322 77 310 77 C298 77 291 68 291 50 Z" fill="#f3e5d8" stroke-width="1.6"/>
+          <path d="M287 52 C282 28 308 17 324 24 C337 30 338 45 332 54 C329 43 320 38 310 39 C300 40 294 46 287 52 Z" fill="#0c0a09" stroke="none"/>
+          <circle cx="303" cy="55" r="5.4" fill="none" stroke-width="1.5"/><circle cx="318" cy="55" r="5.4" fill="none" stroke-width="1.5"/><path d="M308.4 55 h4.2" stroke-width="1.4"/>
+          <path d="M305 66 q5 3 10 0" fill="none" stroke-width="1.3"/>
+          <path d="M282 112 H340 V150 H282 Z" fill="#d9a75b" stroke="#5c4320" stroke-width="1.4"/>
+          <path d="M282 112 l8 -9 h58 l-8 9" fill="#e6bd7c" stroke="#5c4320" stroke-width="1.4"/>
+          <path d="M276 126 C270 136 276 150 286 150" fill="none" stroke-width="1.5"/><path d="M344 126 C350 136 344 150 334 150" fill="none" stroke-width="1.5"/>
+          <ellipse cx="288" cy="149" rx="7" ry="4.5" fill="#f3e5d8" stroke-width="1.2"/><ellipse cx="332" cy="149" rx="7" ry="4.5" fill="#f3e5d8" stroke-width="1.2"/>
+        </g>
+      </svg>
+      <h2 class="h2">Spot a role that fits? Send it over in a minute.</h2>
+      <p class="sub">Open a short note on GitHub with the link. If it scores well, it joins the list with the next update.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/mohababoserie/job-applications-tracker/issues/new" target="_blank" rel="noopener">Suggest a role</a>
+        <a class="btn btn-secondary" href="https://github.com/mohababoserie/job-applications-tracker" target="_blank" rel="noopener">Open the repo <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="small">Needs a free GitHub account.</p>
+    </div>
+  </section>
+
+  <!-- ========== Questions ========== -->
+  <section class="section" id="questions">
+    <div class="wrap">
+      <h2 class="h2">Questions</h2>
+      <div class="qa" data-qa>
+        <button class="q" type="button" aria-expanded="true" aria-controls="a1"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M6 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>How is a role scored?</button>
+        <div class="a" id="a1"><p>Each post gets up to 100 points: title 25, industry 25, experience 15, location 15, requirements 15 and freshness 5. Roles in Egypt score highest on location; roles abroad score well when they clearly hire candidates from Egypt. Anything under 55 is skipped.</p></div>
+        <button class="q" type="button" aria-expanded="false" aria-controls="a2"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M6 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>How often does this page update?</button>
+        <div class="a" id="a2" hidden><p>Every morning. New matches are added, and statuses change as applications move on. The time of the last update is at the top of the page.</p></div>
+        <button class="q" type="button" aria-expanded="false" aria-controls="a3"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M6 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Is every role still open?</button>
+        <div class="a" id="a3" hidden><p>Not always. Posts can close without notice, and some were already a few weeks old when found. Each role shows when it was posted and links to the original post.</p></div>
+        <button class="q" type="button" aria-expanded="false" aria-controls="a4"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="M6 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Can I use the data?</button>
+        <div class="a" id="a4" hidden><p>Yes. Download <a href="tracker.csv" download>tracker.csv</a> or <a href="data.json">data.json</a>, or browse the full history on <a href="https://github.com/mohababoserie/job-applications-tracker/commits/main" target="_blank" rel="noopener">GitHub</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Closing card ========== -->
+  <section class="wrap">
+    <div class="closing">
+      <div>
+        <h2 class="h2">The next role is already on the list. <span class="pale">New matches arrive every morning.</span></h2>
+        <p>Have a look at the best fits, or download everything and filter it your own way.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#roles">See open roles</a>
+          <a class="btn btn-secondary" href="tracker.csv" download>Download CSV</a>
+        </div>
+      </div>
+      <div class="art">
+        <svg viewBox="0 0 370 260" aria-hidden="true">
+          <path d="M40 250 C90 170 120 120 200 90 C260 68 300 40 330 6" fill="none" stroke="#3ba6f1" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M70 252 C120 190 170 150 230 130 C280 112 320 80 350 40" fill="none" stroke="#a99be8" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M20 240 C60 200 90 160 150 140 C210 120 250 90 270 30" fill="none" stroke="#d9a75b" stroke-width="1.6" stroke-linecap="round"/>
+          <g stroke="#5c4320" stroke-width="1.4" stroke-linejoin="round">
+            <path d="M150 254 V204 H250 V254 Z" fill="#d9a75b"/><path d="M150 204 l10 -10 h100 l-10 10" fill="#e6bd7c"/><path d="M250 204 l10 -10 V244 l-10 10" fill="#c48f42"/>
+          </g>
+          <g stroke="#0c0a09" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M176 198 C170 214 168 230 150 246 h18 C184 232 190 218 192 204 z" fill="#1c1917" stroke-width="1.4"/>
+            <path d="M206 198 C214 214 226 228 236 246 h16 C240 226 230 210 222 196 z" fill="#1c1917" stroke-width="1.4"/>
+            <path d="M174 140 C176 128 188 122 200 122 C214 122 224 128 226 140 L230 202 H170 Z" fill="#d6cdbf" stroke-width="1.5"/>
+            <path d="M182 156 l-5 12 M190 176 l-5 12 M218 154 l5 11 M214 180 l5 10" stroke="#8a7f70" stroke-width=".9"/>
+            <path d="M192 108 L192 122 Q200 127 208 122 L208 108" fill="#f1e2d3" stroke-width="1.4"/>
+            <path d="M181 86 C180 69 220 68 220 87 C220 104 212 113 200 113 C188 113 181 104 181 86 Z" fill="#f3e5d8" stroke-width="1.6"/>
+            <path d="M177 88 C172 64 198 53 214 60 C227 66 228 81 222 90 C219 79 210 74 200 75 C190 76 184 82 177 88 Z" fill="#0c0a09" stroke="none"/>
+            <circle cx="193" cy="92" r="5.2" fill="none" stroke-width="1.5"/><circle cx="207" cy="92" r="5.2" fill="none" stroke-width="1.5"/><path d="M198.2 92 h3.6" stroke-width="1.4"/>
+            <path d="M195 103 q5 2.5 10 0" fill="none" stroke-width="1.3"/>
+            <rect x="182" y="140" width="40" height="52" rx="3" fill="#fff" stroke-width="1.3" transform="rotate(-6 202 166)"/>
+            <path d="M190 152 h22 M190 160 h16 M190 168 h20" stroke="#3ba6f1" stroke-width="1.5" transform="rotate(-6 202 166)"/>
+            <path d="M174 150 C166 164 172 180 184 182" fill="none" stroke-width="1.5"/><path d="M226 150 C234 164 228 180 216 182" fill="none" stroke-width="1.5"/>
+            <ellipse cx="185" cy="181" rx="6.5" ry="4.5" fill="#f3e5d8" stroke-width="1.2"/><ellipse cx="216" cy="180" rx="6.5" ry="4.5" fill="#f3e5d8" stroke-width="1.2"/>
+          </g>
+        </svg>
+      </div>
     </div>
   </section>
 </main>
 
-<!-- 6. Closing invitation -->
-<footer class="closing">
-  <span class="orbit a" aria-hidden="true"></span>
-  <span class="orbit b" aria-hidden="true"></span>
-  <div class="grid">
-    <h2 class="invite">
-      <span class="line">Spotted</span>
-      <span class="line">a fit? <a class="capsule cta" href="https://github.com/mohababoserie/job-applications-tracker/issues/new" target="_blank" rel="noopener">Suggest it <span class="arr ne">↗</span></a></span>
-      <span class="line">Let’s land it</span>
-      <span class="line">To+gether</span>
-    </h2>
-    <nav class="footnav" aria-label="Footer">
-      <div><h4 class="label">Tracker</h4><ul><li><a class="tlink" href="#roles">Roles</a></li><li><a class="tlink" href="#pipeline">Pipeline</a></li><li><a class="tlink" href="#about">About</a></li></ul></div>
-      <div><h4 class="label">Data</h4><ul><li><a class="tlink" href="tracker.csv">CSV <span>↓</span></a></li><li><a class="tlink" href="https://github.com/mohababoserie/job-applications-tracker" target="_blank" rel="noopener">Repo <span>↗</span></a></li><li><a class="tlink" href="https://github.com/mohababoserie/job-applications-tracker/commits/main" target="_blank" rel="noopener">History <span>↗</span></a></li></ul></div>
-      <div><h4 class="label">Updated</h4><ul><li class="label" data-updated-date>—</li><li class="label">Daily</li></ul></div>
-    </nav>
-  </div>
-  <div class="bottom">
-    <div class="utils micro"><span>Scores are fit out of 100</span><span>Data refreshes on every update</span></div>
-    <div class="bigid">Job Search<sup>+</sup></div>
+<footer class="footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="#top"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#3ba6f1"/><path d="M7 12.5l3.2 3.2L17 8.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Job Search</a>
+        <p>A daily shortlist of Sales Manager roles in building materials, scored for fit.</p>
+      </div>
+      <nav class="fcols" aria-label="Footer">
+        <div><h4>Tracker</h4><ul><li><a href="#roles">Roles</a></li><li><a href="#pipeline">Pipeline</a></li><li><a href="#questions">Questions</a></li></ul></div>
+        <div><h4>Data</h4><ul><li><a href="tracker.csv" download>tracker.csv</a></li><li><a href="data.json">data.json</a></li><li><a href="https://github.com/mohababoserie/job-applications-tracker#readme" target="_blank" rel="noopener">README</a></li></ul></div>
+        <div><h4>Repo</h4><ul><li><a href="https://github.com/mohababoserie/job-applications-tracker" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://github.com/mohababoserie/job-applications-tracker/commits/main" target="_blank" rel="noopener">History</a></li><li><a href="https://github.com/mohababoserie/job-applications-tracker/issues/new" target="_blank" rel="noopener">Suggest a role</a></li></ul></div>
+        <div><h4>Status</h4><ul><li class="live"><i aria-hidden="true"></i>Updates daily</li><li>Last: <span data-updated-date>—</span></li></ul></div>
+      </nav>
+    </div>
+    <div class="baseline"><span>Built from public job posts on Bayt and LinkedIn.</span><span>© 2026 Job Search</span></div>
   </div>
 </footer>
 
 <script>
 (function () {
   const LABEL = {shortlisted:'Shortlisted',tailored:'CV ready',applied:'Applied',interview:'Interview',offer:'Offer',rejected:'Rejected',withdrawn:'Withdrawn',skipped:'Skipped'};
-  const GROUP = {
-    open: ['shortlisted','tailored'],
-    progress: ['applied','interview','offer'],
-    closed: ['rejected','withdrawn'],
-    skipped: ['skipped'],
-  };
+  const GROUP = {open:['shortlisted','tailored'], progress:['applied','interview','offer'], closed:['rejected','withdrawn'], skipped:['skipped']};
+  const COUNTRY = {KSA:'Saudi Arabia'};
   let jobs = [], view = 'open', country = '';
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const inGroup = (j, g) => g === 'all' || (GROUP[g] || []).includes(j.status);
   const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : null;
-  const fmtDate = (s) => { if (!s || !/^\d{4}-\d{2}-\d{2}/.test(s)) return s || '—'; const d = new Date(s.slice(0, 10) + 'T00:00:00Z'); return d.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'}); };
-  const supEl = (text, n) => { const s = el('span', null, text); const sup = el('sup', null, String(n)); s.append(sup); return s; };
+  const fmtDate = (s) => { if (!s || !/^\d{4}-\d{2}-\d{2}/.test(s)) return s || '—'; return new Date(s.slice(0,10)+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}); };
+  const cname = (c) => COUNTRY[c] || c || 'Other';
+  const count = (list) => jobs.filter((j) => list.includes(j.status)).length;
+  const byScore = (a, b) => (b.score ?? -1) - (a.score ?? -1);
 
-  // nav fade once the page moves past the opening
-  const nav = $('.nav');
-  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > window.innerHeight * 0.8);
-  window.addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  // questions
+  $$('.q').forEach((q) => q.addEventListener('click', () => {
+    const open = q.getAttribute('aria-expanded') !== 'true';
+    q.setAttribute('aria-expanded', open);
+    document.getElementById(q.getAttribute('aria-controls')).hidden = !open;
+  }));
+  // R shortcut
+  document.addEventListener('keydown', (e) => {
+    if (e.key.toLowerCase() === 'r' && !e.metaKey && !e.ctrlKey && !e.altKey && !/input|select|textarea/i.test(e.target.tagName)) location.hash = '#roles';
+  });
 
-  // menu
-  const btn = $('.menu-btn'), menu = $('#menu');
-  btn.addEventListener('click', () => { const open = btn.getAttribute('aria-expanded') !== 'true'; btn.setAttribute('aria-expanded', open); menu.hidden = !open; });
-  menu.addEventListener('click', (e) => { if (e.target.closest('a')) { btn.setAttribute('aria-expanded', 'false'); menu.hidden = true; } });
-
-  function renderLedger() {
-    const count = (st) => jobs.filter((j) => j.status === st).length;
-    const countries = {};
-    jobs.filter((j) => j.status !== 'skipped').forEach((j) => { const c = j.country || 'Other'; countries[c] = (countries[c] || 0) + 1; });
-    const rows = [
-      ['Open matches', [['Shortlisted', count('shortlisted')], ['CV ready', count('tailored')]]],
-      ['In progress', [['Applied', count('applied')], ['Interview', count('interview')], ['Offer', count('offer')]]],
-      ['Closed', [['Rejected', count('rejected')], ['Withdrawn', count('withdrawn')]]],
-      ['Not a fit', [['Skipped', count('skipped')]]],
-      ['Markets', Object.entries(countries).sort((a, b) => b[1] - a[1])],
-    ];
-    const ol = $('[data-ledger]');
-    ol.replaceChildren(...rows.map(([name, details], i) => {
-      const li = el('li', 'lrow');
-      li.append(el('span', 'micro', String(i + 1).padStart(2, '0')), el('span', 'name', name));
-      const d = el('span', 'detail micro');
-      d.append(...details.map(([t, n]) => supEl(t, n)));
-      li.append(d);
-      return li;
+  function bars(container, rows) {
+    const max = Math.max(1, ...rows.map((r) => r[1]));
+    container.replaceChildren(...rows.map(([label, n]) => {
+      const row = el('div', 'f-row');
+      const track = el('div', 'track'); const b = el('b', n ? '' : 'zero'); b.style.width = (n ? Math.max(4, n / max * 100) : 3) + '%'; track.append(b);
+      row.append(el('span', 'l', label), track, el('span', 'n', String(n)));
+      return row;
     }));
-    $('[data-total]').textContent = jobs.length;
+  }
+
+  function renderOverview() {
+    const k = {open: count(GROUP.open), ready: count(['tailored']), sent: count(['applied','interview','offer','rejected','withdrawn']), interviews: count(['interview','offer'])};
+    Object.entries(k).forEach(([key, v]) => { const n = $(`[data-k="${key}"]`); if (n) n.textContent = v; });
+
+    const top = jobs.filter((j) => inGroup(j, 'open')).sort(byScore).slice(0, 5);
+    $('[data-top]').replaceChildren(...top.map((j) => {
+      const r = el('div', 'top-row');
+      const t = el('div'); const tt = el('span', 't', j.title); tt.style.display = 'block'; t.append(tt, el('span', 'c', j.company + ' · ' + cname(j.country)));
+      const bar = el('div', 'bar'); const b = el('b'); b.style.width = (j.score || 0) + '%'; bar.append(b);
+      r.append(t, bar, el('span', 'n', j.score == null ? '—' : String(j.score)));
+      return r;
+    }));
+
+    const m = {}; jobs.filter((j) => inGroup(j, 'open')).forEach((j) => { const c = j.country || 'Other'; m[c] = (m[c] || 0) + 1; });
+    const ms = Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const max = Math.max(1, ...ms.map((x) => x[1]));
+    $('[data-chart]').replaceChildren(...ms.map(([c, n]) => { const col = el('div', 'col'); const b = el('b'); b.style.height = Math.max(4, n / max * 82) + '%'; col.append(el('span', null, String(n)), b); return col; }));
+    $('[data-chart-x]').replaceChildren(...ms.map(([c]) => el('span', null, c)));
+
+    bars($('[data-funnel]'), [['Shortlisted', count(['shortlisted'])], ['CV ready', count(['tailored'])], ['Applied', count(['applied'])], ['Interview', count(['interview'])], ['Offer', count(['offer'])]]);
+    const all = {}; jobs.filter((j) => j.status !== 'skipped').forEach((j) => { const c = cname(j.country); all[c] = (all[c] || 0) + 1; });
+    bars($('[data-markets]'), Object.entries(all).sort((a, b) => b[1] - a[1]).slice(0, 5));
+
     Object.keys(GROUP).concat('all').forEach((g) => { const s = $(`[data-c="${g}"]`); if (s) s.textContent = jobs.filter((j) => inGroup(j, g)).length; });
   }
 
   function renderCountries() {
     const sel = $('[data-country]');
     const list = Array.from(new Set(jobs.map((j) => j.country).filter(Boolean))).sort();
-    sel.replaceChildren(new Option('All countries', ''), ...list.map((c) => new Option(c, c)));
+    sel.replaceChildren(new Option('All countries', ''), ...list.map((c) => new Option(cname(c), c)));
     sel.value = list.includes(country) ? country : '';
   }
 
-  function renderRows() {
-    const stack = $('[data-stack]');
-    const rows = jobs.filter((j) => inGroup(j, view) && (!country || j.country === country))
-      .sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
-    if (!rows.length) { stack.replaceChildren(el('div', 'empty label', 'No roles here yet.')); return; }
-    stack.replaceChildren(...rows.map((j) => {
-      const card = el('article', 'opp');
-      const top = el('div', 'top');
-      const who = el('div', 'who');
-      who.append(el('span', 'outline', j.location || j.country || '—'), el('h3', null, j.title || 'Untitled role'), el('span', 'co', j.company || ''));
-      const act = el('div', 'act');
-      const sc = el('div', 'score');
-      sc.append(el('span', 'micro', 'Fit score'), el('b', null, j.score == null ? '—' : j.score + '/100'));
-      act.append(sc);
-      const u = safeUrl(j.link);
-      if (u) {
-        const a = el('a', 'capsule'); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        a.append('View post ', el('span', 'arr ne', '↗'));
-        act.append(a);
-      }
-      top.append(who, act);
-      const meta = el('div', 'meta');
-      const m = (k, v, cls) => { const d = el('div'); d.append(el('span', 'micro', k)); const s = el('span', 'label ' + (cls || ''), v); d.append(s); return d; };
-      meta.append(m('Status', LABEL[j.status] || j.status, 'st ' + j.status));
-      meta.append(m('Posted', fmtDate(j.posted)));
-      meta.append(m('Found', fmtDate(j.date_found)));
-      if (j.applied) meta.append(m('Applied', fmtDate(j.applied)));
-      if (j.notes) { const n = el('div', 'note'); n.append(el('span', 'micro', 'Notes'), el('span', null, j.notes)); meta.append(n); }
-      card.append(top, meta);
-      return card;
+  function renderRoles() {
+    const box = $('[data-list]');
+    const rows = jobs.filter((j) => inGroup(j, view) && (!country || j.country === country)).sort(byScore);
+    if (!rows.length) { box.replaceChildren(el('div', 'empty', 'No roles here yet.')); return; }
+    box.replaceChildren(...rows.map((j) => {
+      const r = el('article', 'role');
+      const ring = el('div', 'ring'); ring.style.setProperty('--p', j.score || 0); ring.setAttribute('aria-label', 'Fit score ' + (j.score ?? 'not scored') + ' out of 100'); ring.append(el('span', null, j.score == null ? '—' : String(j.score)));
+      const main = el('div'); main.append(el('h3', 't', j.title || 'Untitled role'), el('div', 'co', j.company || ''));
+      if (j.notes) main.append(el('div', 'note', j.notes));
+      const where = el('div', 'where', j.location || cname(j.country)); where.append(el('small', null, 'Posted ' + fmtDate(j.posted)));
+      const st = el('div', 'st'); st.append(el('span', 'pill ' + j.status, LABEL[j.status] || j.status));
+      const go = el('div', 'go'); const u = safeUrl(j.link);
+      if (u) { const a = el('a', null, 'View post ↗'); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; go.append(a); }
+      r.append(ring, main, where, st, go);
+      return r;
     }));
   }
 
-  $$('[data-filter]').forEach((b) => b.addEventListener('click', () => {
-    view = b.dataset.filter;
-    $$('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', x === b));
-    renderRows();
-  }));
-  $('[data-country]').addEventListener('change', (e) => { country = e.target.value; renderRows(); });
+  $$('[data-filter]').forEach((b) => b.addEventListener('click', () => { view = b.dataset.filter; $$('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', x === b)); renderRoles(); }));
+  $('[data-country]').addEventListener('change', (e) => { country = e.target.value; renderRoles(); });
 
   fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       jobs = (data.jobs || []).filter((j) => j && j.job_id);
-      const d = data.updated ? new Date(data.updated) : null;
-      if (d) {
+      if (data.updated) {
+        const d = new Date(data.updated);
         const day = d.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'});
-        $$('[data-updated]').forEach((e) => { e.textContent = day + ', ' + d.toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit'}); });
+        const time = d.toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit'});
+        $$('[data-updated]').forEach((e) => { e.textContent = day + ', ' + time; });
+        $$('[data-updated-short]').forEach((e) => { e.textContent = day; });
         $$('[data-updated-date]').forEach((e) => { e.textContent = day; });
       }
       if (!jobs.some((j) => inGroup(j, 'open'))) { view = 'all'; $$('[data-filter]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.filter === 'all')); }
-      renderLedger(); renderCountries(); renderRows();
+      renderOverview(); renderCountries(); renderRoles();
     })
-    .catch(() => {
-      $('[data-stack]').replaceChildren(el('div', 'empty label', 'The roles could not load. Refresh the page to try again.'));
-      $('[data-ledger]').replaceChildren(el('li', 'lrow', 'The pipeline could not load.'));
-    });
+    .catch(() => { $('[data-list]').replaceChildren(el('div', 'empty', 'The roles could not load. Refresh the page to try again.')); });
 })();
 </script>
 </body>
